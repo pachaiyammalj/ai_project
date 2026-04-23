@@ -1,0 +1,20 @@
+{
+  "labels": [
+    "joy",
+    "sad"
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "per_class_recall": {
+    "joy": 0.0,
+    "sad": 0.0
+  }
+}
